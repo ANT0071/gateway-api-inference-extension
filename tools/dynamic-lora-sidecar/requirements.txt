@@ -1,4 +1,4 @@
-aiohttp==3.12.12
+aiohttp==3.13.3
 jsonschema==4.24.0
 prometheus_client==0.22.1
 PyYAML==6.0.2
